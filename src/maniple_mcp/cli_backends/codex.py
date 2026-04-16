@@ -125,7 +125,8 @@ class CodexCLI(AgentCLI):
             "for shortcuts",  # Status bar shows "? for shortcuts"
             "What can I help you with?",  # Legacy prompt (older versions)
             "codex>",  # Alternative prompt pattern
-            "»",  # Codex uses this prompt symbol
+            "›",  # Current Codex prompt symbol in the TUI
+            "»",  # Older/alternate Codex prompt symbol
             "Waiting for messages",  # Happy codex wrapper
             "Codex Agent Running",  # Happy codex status bar
         ]

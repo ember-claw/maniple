@@ -265,6 +265,12 @@ class TestCodexCLI:
         patterns = cli.ready_patterns()
         assert len(patterns) > 0
 
+    def test_ready_patterns_include_current_prompt_symbol(self):
+        """Ready patterns should include the current Codex prompt glyph."""
+        cli = CodexCLI()
+        patterns = cli.ready_patterns()
+        assert "›" in patterns
+
     def test_idle_detection_method(self):
         """Idle detection should use JSONL streaming (captures output via tee)."""
         cli = CodexCLI()
